@@ -1,0 +1,126 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Corpo */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(120deg, #ffe4ec, #fff6cc);
+  color: #444;
+  text-align: center;
+}
+
+/* Cabeçalho */
+header {
+  padding: 40px;
+  animation: fadeIn 1.5s ease;
+}
+
+header h1 {
+  font-size: 3rem;
+  color: #ff7aa2;
+}
+
+header p {
+  font-size: 1.2rem;
+}
+
+/* Produtos */
+.produtos {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+/* Cards */
+.card {
+  background: #ffffffcc;
+  border-radius: 20px;
+  padding: 20px;
+  width: 220px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+
+  transition: transform 0.3s, box-shadow 0.3s;
+  animation: subir 1s ease;
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 10px;
+}
+
+
+
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* Texto */
+.card h2 {
+  color: #ff7aa2;
+}
+
+.card span {
+  display: block;
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+/* Botão */
+button {
+  background: #ffd966;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+
+  transition: all 0.3s;
+}
+
+button:hover {
+  background: #ffb347;
+  transform: scale(1.1);
+}
+
+/* Rodapé */
+footer {
+  margin-top: 30px;
+  padding: 20px;
+  font-size: 0.9rem;
+}
+
+/* ANIMAÇÕES */
+
+/* Fade inicial */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Cards subindo */
+@keyframes subir {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
